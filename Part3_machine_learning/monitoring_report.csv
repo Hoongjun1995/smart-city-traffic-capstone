@@ -1,0 +1,6 @@
+check,reference,current,change,threshold,status
+prediction_MAE_change,358.397,220.234,0.614,1.25,PASS
+feature_temp,281.42,280.624,0.064,0.5,PASS
+feature_clouds_all,49.925,47.126,0.072,0.5,PASS
+feature_hour,11.397,11.402,0.001,0.5,PASS
+feature_rain_1h,0.138,0.1,0.034,0.5,PASS

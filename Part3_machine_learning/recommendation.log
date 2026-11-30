@@ -1,0 +1,7 @@
+2026-11-30 23:40:35,524 | INFO | __main__ | Loaded 48187 traffic observations
+2026-11-30 23:40:35,540 | INFO | __main__ | Selected weekday, weather All, travel window 20-22
+2026-11-30 23:40:35,571 | INFO | __main__ | Selected weekday, weather All, travel window 20-22
+2026-11-30 23:40:35,587 | INFO | __main__ | Selected weekday, weather Clear, travel window 20-22
+2026-11-30 23:40:35,618 | INFO | __main__ | Selected weekday, weather Rain, travel window 20-22
+2026-11-30 23:40:35,634 | INFO | __main__ | Selected weekend, weather All, travel window 06-08
+2026-11-30 23:40:35,634 | INFO | __main__ | Saved recommendations and sample travel windows

@@ -1,0 +1,18 @@
+{
+  "status_code": 200,
+  "request": {
+    "date_time": "2017-09-04T10:00:00",
+    "weather_main": "Clear",
+    "temp": 294.15,
+    "rain_1h": 0,
+    "snow_1h": 0,
+    "clouds_all": 10,
+    "is_holiday": 1
+  },
+  "response": {
+    "model": "random_forest_regression",
+    "note": "Historical corridor prediction; not live traffic or accident probability",
+    "predicted_traffic_volume": 4265.3,
+    "unit": "vehicles per recorded hour"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "overall_status": "PASS",
+  "purpose": "Offline simulated monitoring using historical training/test periods",
+  "reference_rows": 38549,
+  "current_rows": 9638,
+  "error_alert_rule": "later test MAE > 1.25 * earlier test MAE",
+  "feature_alert_rule": "abs(test_mean - train_mean) / train_std > 0.5",
+  "checks": [
+    {
+      "check": "prediction_MAE_change",
+      "reference": 358.397,
+      "current": 220.234,
+      "change": 0.614,
+      "threshold": 1.25,
+      "status": "PASS"
+    },
+    {
+      "check": "feature_temp",
+      "reference": 281.42,
+      "current": 280.624,
+      "change": 0.064,
+      "threshold": 0.5,
+      "status": "PASS"
+    },
+    {
+      "check": "feature_clouds_all",
+      "reference": 49.925,
+      "current": 47.126,
+      "change": 0.072,
+      "threshold": 0.5,
+      "status": "PASS"
+    },
+    {
+      "check": "feature_hour",
+      "reference": 11.397,
+      "current": 11.402,
+      "change": 0.001,
+      "threshold": 0.5,
+      "status": "PASS"
+    },
+    {
+      "check": "feature_rain_1h",
+      "reference": 0.138,
+      "current": 0.1,
+      "change": 0.034,
+      "threshold": 0.5,
+      "status": "PASS"
+    }
+  ],
+  "limitation": "This is not live monitoring or an automatic production retraining system"
+}

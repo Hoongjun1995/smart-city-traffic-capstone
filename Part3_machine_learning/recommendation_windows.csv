@@ -1,0 +1,13 @@
+day_type,weather,start_hour,end_hour,records,avg_traffic
+weekday,All,20,22,2843,2757.5
+weekday,All,19,21,2825,3068.9
+weekday,All,18,20,2846,3872.1
+weekday,Clear,20,22,818,2831.2
+weekday,Clear,19,21,751,3156.5
+weekday,Clear,18,20,695,3960.3
+weekday,Rain,20,22,350,2689.8
+weekday,Rain,19,21,356,3028.2
+weekday,Rain,18,20,381,3830.7
+weekend,All,6,8,1202,1340.5
+weekend,All,7,9,1206,1963.4
+weekend,All,8,10,1179,2716.9

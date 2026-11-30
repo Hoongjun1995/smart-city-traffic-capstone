@@ -1,0 +1,3 @@
+2026-11-30 23:40:55,425 | INFO | __main__ | Loaded saved regression model (26 input features)
+2026-11-30 23:40:55,461 | INFO | __main__ | Prediction request processed: 4265.3 vehicles
+2026-11-30 23:40:55,467 | INFO | __main__ | Deployment API test PASS; returned prediction: {'model': 'random_forest_regression', 'note': 'Historical corridor prediction; not live traffic or accident probability', 'predicted_traffic_volume': 4265.3, 'unit': 'vehicles per recorded hour'}

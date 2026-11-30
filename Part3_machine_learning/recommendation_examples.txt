@@ -1,0 +1,7 @@
+For a weekday trip in all weather, consider traveling between 20:00 and 22:00. Historical average traffic in this 2-hour window was 2,758 vehicles per recorded hour (2843 observations). This is not a live traffic or alternative-route recommendation.
+
+For a weekday trip in clear weather, consider traveling between 20:00 and 22:00. Historical average traffic in this 2-hour window was 2,831 vehicles per recorded hour (818 observations). This is not a live traffic or alternative-route recommendation.
+
+For a weekday trip in rain weather, consider traveling between 20:00 and 22:00. Historical average traffic in this 2-hour window was 2,690 vehicles per recorded hour (350 observations). This is not a live traffic or alternative-route recommendation.
+
+For a weekend trip in all weather, consider traveling between 06:00 and 08:00. Historical average traffic in this 2-hour window was 1,340 vehicles per recorded hour (1202 observations). This is not a live traffic or alternative-route recommendation.
