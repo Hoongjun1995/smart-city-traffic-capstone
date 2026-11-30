@@ -17,3 +17,12 @@
 2026-11-30 22:53:20,328 | INFO | __main__ | Cleaning finished: 48187 rows, 9 columns
 2026-11-30 22:53:20,562 | INFO | __main__ | Saved cleaned data to C:\Users\PC\Documents\smart-city-traffic-capstone\Part2_python\cleaned_traffic.csv
 2026-11-30 22:53:20,562 | INFO | __main__ | Pipeline completed successfully
+2026-11-30 23:02:15,670 | INFO | __main__ | Loaded cleaned data from C:\Users\PC\Documents\smart-city-traffic-capstone\Part2_python\cleaned_traffic.csv
+2026-11-30 23:02:15,670 | INFO | __main__ | Before feature engineering: 48187 rows, 9 columns
+2026-11-30 23:02:15,719 | INFO | __main__ | Created hour, weekday, weekend and cyclical time features
+2026-11-30 23:02:15,750 | INFO | __main__ | Created weather indicators and 11 weather encoding columns
+2026-11-30 23:02:15,750 | INFO | __main__ | Scaled temperature and cloud coverage
+2026-11-30 23:02:15,765 | INFO | __main__ | Created quartile-based congestion categories: Low, Medium, High, Severe
+2026-11-30 23:02:15,765 | INFO | __main__ | After feature engineering: 48187 rows, 34 columns
+2026-11-30 23:02:16,453 | INFO | __main__ | Saved feature-engineered data to C:\Users\PC\Documents\smart-city-traffic-capstone\Part2_python\feature_engineered_traffic.csv
+2026-11-30 23:02:16,453 | INFO | __main__ | Feature engineering completed successfully
