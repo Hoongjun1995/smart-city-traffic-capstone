@@ -1,0 +1,10 @@
+Traffic Visualisation Findings
+
+1. Traffic by hour:
+   The highest average traffic is at 16:00 (5664 vehicles). The lowest is at 03:00 (371 vehicles).
+
+2. Weekday versus weekend:
+   Weekday average: 3533 vehicles; weekend average: 2571 vehicles.
+
+3. Weather conditions:
+   Clouds has the highest average (3618 vehicles), and Squall the lowest (2062 vehicles). Weather differences are associations, not proof of causation.
