@@ -1,0 +1,19 @@
+2026-11-30 22:53:20,187 | INFO | __main__ | Loaded CSV: 48204 rows, 9 columns
+2026-11-30 22:53:20,187 | INFO | __main__ | Schema validated: all 9 expected columns found
+2026-11-30 22:53:20,203 | INFO | __main__ | Checked categorical column: holiday
+2026-11-30 22:53:20,218 | INFO | __main__ | Checked categorical column: weather_main
+2026-11-30 22:53:20,234 | WARNING | __main__ | Standardised 1730 rows in weather_description
+2026-11-30 22:53:20,234 | INFO | __main__ | Checked categorical column: weather_description
+2026-11-30 22:53:20,265 | INFO | __main__ | Date/time parsing completed
+2026-11-30 22:53:20,281 | WARNING | __main__ | Dropped 17 duplicate rows
+2026-11-30 22:53:20,312 | INFO | __main__ | Duplicate check completed
+2026-11-30 22:53:20,312 | INFO | __main__ | Traffic volume validation completed
+2026-11-30 22:53:20,312 | WARNING | __main__ | Imputing 10 invalid/outlier values in temp using monthly median
+2026-11-30 22:53:20,328 | INFO | __main__ | Checked outliers and missing values in temp
+2026-11-30 22:53:20,328 | WARNING | __main__ | Imputing 1 invalid/outlier values in rain_1h using monthly median
+2026-11-30 22:53:20,328 | INFO | __main__ | Checked outliers and missing values in rain_1h
+2026-11-30 22:53:20,328 | INFO | __main__ | Checked outliers and missing values in snow_1h
+2026-11-30 22:53:20,328 | INFO | __main__ | Checked outliers and missing values in clouds_all
+2026-11-30 22:53:20,328 | INFO | __main__ | Cleaning finished: 48187 rows, 9 columns
+2026-11-30 22:53:20,562 | INFO | __main__ | Saved cleaned data to C:\Users\PC\Documents\smart-city-traffic-capstone\Part2_python\cleaned_traffic.csv
+2026-11-30 22:53:20,562 | INFO | __main__ | Pipeline completed successfully
