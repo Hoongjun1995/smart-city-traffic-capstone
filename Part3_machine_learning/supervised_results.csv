@@ -1,0 +1,5 @@
+task,algorithm,MAE,R2,accuracy,precision,recall,F1,ROC_AUC
+regression,linear_regression,823.59,0.7158,,,,,
+regression,random_forest_regression,289.32,0.9299,,,,,
+classification,logistic_regression,,,0.9532,0.7441,0.9883,0.849,0.9905
+classification,random_forest_classification,,,0.9782,0.8657,0.9899,0.9236,0.9943

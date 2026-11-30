@@ -1,0 +1,41 @@
+{
+  "feature_columns": [
+    "hour",
+    "day_of_week",
+    "is_weekend",
+    "hour_sin",
+    "hour_cos",
+    "day_sin",
+    "day_cos",
+    "is_holiday",
+    "is_rainy",
+    "is_low_visibility",
+    "is_severe_weather",
+    "temp",
+    "rain_1h",
+    "snow_1h",
+    "clouds_all",
+    "weather_Clear",
+    "weather_Clouds",
+    "weather_Drizzle",
+    "weather_Fog",
+    "weather_Haze",
+    "weather_Mist",
+    "weather_Rain",
+    "weather_Smoke",
+    "weather_Snow",
+    "weather_Squall",
+    "weather_Thunderstorm"
+  ],
+  "training_rows": 38549,
+  "testing_rows": 9638,
+  "test_start": "2017-11-01 20:00:00",
+  "test_end": "2018-09-30 23:00:00",
+  "severe_weather": [
+    "Thunderstorm",
+    "Snow",
+    "Squall"
+  ],
+  "classification_target": "high_risk = (congestion_category in High/Severe) AND (weather_main in severe_weather OR is_low_visibility == 1). This is a teaching proxy, NOT an observed accident label.",
+  "leakage_note": "traffic_volume and congestion_category excluded from predictors"
+}

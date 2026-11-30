@@ -1,0 +1,19 @@
+2026-11-30 23:22:09,125 | INFO | __main__ | Loading C:\Users\PC\Documents\smart-city-traffic-capstone\Part2_python\feature_engineered_traffic.csv
+2026-11-30 23:22:09,297 | INFO | __main__ | Loaded 48187 rows and 34 columns
+2026-11-30 23:22:09,313 | INFO | __main__ | Proxy high-risk class: 5438 of 48187 rows (11.3%)
+2026-11-30 23:22:09,313 | INFO | __main__ | Chronological 80/20 split: 38549 training, 9638 testing rows
+2026-11-30 23:22:09,313 | INFO | __main__ | Test interval: 2017-11-01 20:00:00 to 2018-09-30 23:00:00
+2026-11-30 23:22:09,313 | INFO | __main__ | Training linear_regression
+2026-11-30 23:22:09,391 | INFO | __main__ | linear_regression: MAE=823.59, R2=0.7158
+2026-11-30 23:22:09,391 | INFO | __main__ | Saved model: C:\Users\PC\Documents\smart-city-traffic-capstone\Part3_machine_learning\models\linear_regression.joblib
+2026-11-30 23:22:09,391 | INFO | __main__ | Training random_forest_regression
+2026-11-30 23:22:10,340 | INFO | __main__ | random_forest_regression: MAE=289.32, R2=0.9299
+2026-11-30 23:22:10,434 | INFO | __main__ | Saved model: C:\Users\PC\Documents\smart-city-traffic-capstone\Part3_machine_learning\models\random_forest_regression.joblib
+2026-11-30 23:22:10,434 | INFO | __main__ | Training logistic_regression
+2026-11-30 23:22:10,559 | INFO | __main__ | logistic_regression: accuracy=0.9532, precision=0.7441, recall=0.9883, F1=0.8490, ROC_AUC=0.9905
+2026-11-30 23:22:10,559 | INFO | __main__ | Saved model: C:\Users\PC\Documents\smart-city-traffic-capstone\Part3_machine_learning\models\logistic_regression.joblib
+2026-11-30 23:22:10,559 | INFO | __main__ | Training random_forest_classification
+2026-11-30 23:22:10,823 | INFO | __main__ | random_forest_classification: accuracy=0.9782, precision=0.8657, recall=0.9899, F1=0.9236, ROC_AUC=0.9943
+2026-11-30 23:22:10,839 | INFO | __main__ | Saved model: C:\Users\PC\Documents\smart-city-traffic-capstone\Part3_machine_learning\models\random_forest_classification.joblib
+2026-11-30 23:22:10,854 | INFO | __main__ | Saved evaluation results and model information
+2026-11-30 23:22:10,854 | INFO | __main__ | Supervised learning completed successfully
