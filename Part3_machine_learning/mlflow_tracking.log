@@ -1,0 +1,10 @@
+2026-11-30 23:35:50,768 | INFO | __main__ | Loaded 5 previously evaluated models
+2026-11-30 23:35:55,000 | INFO | __main__ | MLflow experiment configured: Smart City Traffic Capstone
+2026-11-30 23:35:55,000 | INFO | __main__ | Tracking database: C:\Users\PC\Documents\smart-city-traffic-capstone\Part3_machine_learning\mlflow.db
+2026-11-30 23:35:56,628 | INFO | __main__ | Logged linear_regression (v1_baseline): {'mae': 823.59, 'r2': 0.7158}
+2026-11-30 23:35:56,816 | INFO | __main__ | Logged random_forest_regression (v2_random_forest): {'mae': 289.32, 'r2': 0.9299}
+2026-11-30 23:35:56,909 | INFO | __main__ | Logged logistic_regression (v1_baseline): {'accuracy': 0.9532, 'precision': 0.7441, 'recall': 0.9883, 'f1': 0.849, 'roc_auc': 0.9905}
+2026-11-30 23:35:57,019 | INFO | __main__ | Logged random_forest_classification (v2_random_forest): {'accuracy': 0.9782, 'precision': 0.8657, 'recall': 0.9899, 'f1': 0.9236, 'roc_auc': 0.9943}
+2026-11-30 23:35:57,112 | INFO | __main__ | Logged neural_network_32_16 (v3_neural_network): {'mae': 306.84, 'r2': 0.9301}
+2026-11-30 23:35:57,128 | INFO | __main__ | Saved C:\Users\PC\Documents\smart-city-traffic-capstone\Part3_machine_learning\model_versions.csv and mlflow_findings.txt
+2026-11-30 23:35:57,128 | INFO | __main__ | MLflow tracking completed successfully: 5 runs

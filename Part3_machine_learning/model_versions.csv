@@ -1,0 +1,6 @@
+task,algorithm,model_family,version,run_id,mae,r2,accuracy,precision,recall,f1,roc_auc
+regression,linear_regression,traffic_volume,v1_baseline,842bc103abaf41e6bd748f7a548f9565,823.59,0.7158,,,,,
+regression,random_forest_regression,traffic_volume,v2_random_forest,61670cedff47473bb3143db42b57db48,289.32,0.9299,,,,,
+classification,logistic_regression,proxy_accident_risk,v1_baseline,9ad4fe9e47b646478353bc9e72ad6f5f,,,0.9532,0.7441,0.9883,0.849,0.9905
+classification,random_forest_classification,proxy_accident_risk,v2_random_forest,b5d9cdea08cc43ef9288977bba6ed9fb,,,0.9782,0.8657,0.9899,0.9236,0.9943
+regression,neural_network_32_16,traffic_volume,v3_neural_network,8b1246aeefbb4cf1a4990e401e784c84,306.84,0.9301,,,,,

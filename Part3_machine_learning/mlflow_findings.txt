@@ -1,0 +1,15 @@
+MLflow experiment tracking
+=========================
+Technique selected: MLflow, because it helps compare experiments and
+retain their parameters, metrics, model files and version labels.
+
+Implementation: imported previously trained models from Parts 3 Tasks 1
+and 3. Each existing model has one MLflow run. Results were not
+retrained and metrics were not recalculated by this script.
+Version labels identify candidate model variants, not automatic
+MLflow Model Registry version numbers. See model_versions.csv.
+
+Value: makes comparisons auditable and allows saved files to be reviewed.
+Limitations: stored metrics depend on the earlier holdout test;
+one corridor and the constructed accident-risk proxy limit
+generalisability. Experiment tracking does not monitor live traffic.
