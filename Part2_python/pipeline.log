@@ -26,3 +26,21 @@
 2026-11-30 23:02:15,765 | INFO | __main__ | After feature engineering: 48187 rows, 34 columns
 2026-11-30 23:02:16,453 | INFO | __main__ | Saved feature-engineered data to C:\Users\PC\Documents\smart-city-traffic-capstone\Part2_python\feature_engineered_traffic.csv
 2026-11-30 23:02:16,453 | INFO | __main__ | Feature engineering completed successfully
+2026-11-30 23:06:09,572 | INFO | __main__ | Loaded 48187 rows from C:\Users\PC\Documents\smart-city-traffic-capstone\Part2_python\cleaned_traffic.csv
+2026-11-30 23:06:10,048 | INFO | __main__ | Saved figure: C:\Users\PC\Documents\smart-city-traffic-capstone\Part2_python\figures\traffic_by_hour.png
+2026-11-30 23:06:10,193 | INFO | __main__ | Saved figure: C:\Users\PC\Documents\smart-city-traffic-capstone\Part2_python\figures\weekday_vs_weekend.png
+2026-11-30 23:06:10,384 | INFO | __main__ | Saved figure: C:\Users\PC\Documents\smart-city-traffic-capstone\Part2_python\figures\traffic_by_weather.png
+2026-11-30 23:06:10,384 | INFO | __main__ | Saved chart interpretations: C:\Users\PC\Documents\smart-city-traffic-capstone\Part2_python\figures\chart_interpretations.txt
+2026-11-30 23:06:10,384 | INFO | __main__ | Visualisations completed successfully
+2026-11-30 23:09:12,237 | INFO | __main__ | CLI command invoked: date; arguments: {'command': 'date', 'value': '2017-09-04'}
+2026-11-30 23:09:12,316 | INFO | __main__ | Loaded 48187 traffic records for CLI
+2026-11-30 23:09:12,331 | INFO | __main__ | CLI command completed: date
+2026-11-30 23:09:18,886 | INFO | __main__ | CLI command invoked: busy; arguments: {'command': 'busy'}
+2026-11-30 23:09:18,980 | INFO | __main__ | Loaded 48187 traffic records for CLI
+2026-11-30 23:09:18,980 | INFO | __main__ | CLI command completed: busy
+2026-11-30 23:09:24,680 | INFO | __main__ | CLI command invoked: compare; arguments: {'command': 'compare'}
+2026-11-30 23:09:24,758 | INFO | __main__ | Loaded 48187 traffic records for CLI
+2026-11-30 23:09:24,758 | INFO | __main__ | CLI command completed: compare
+2026-11-30 23:10:45,506 | INFO | __main__ | CLI command invoked: date; arguments: {'command': 'date', 'value': 'invalid-date'}
+2026-11-30 23:10:45,600 | INFO | __main__ | Loaded 48187 traffic records for CLI
+2026-11-30 23:10:45,600 | ERROR | __main__ | CLI failed for command date: Invalid date. Use YYYY-MM-DD, for example 2017-09-04.
