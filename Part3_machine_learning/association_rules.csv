@@ -1,0 +1,92 @@
+rule,support,confidence,lift,matching_records
+Time=Night AND Day=Weekend => Congestion=Low,0.0644,0.8861,3.5443,3104
+Time=Night AND Weather=Precipitation => Congestion=Low,0.0511,0.8533,3.4132,2461
+Time=Night AND Weather=Clouds => Congestion=Low,0.0492,0.8526,3.4104,2372
+Time=Night AND Weather=Clear => Congestion=Low,0.0696,0.8512,3.4049,3353
+Time=Night => Congestion=Low,0.2163,0.8488,3.3951,10424
+Time=Night AND Weather=LowVisibility => Congestion=Low,0.0464,0.8362,3.3447,2236
+Time=Night AND Day=Weekday => Congestion=Low,0.1519,0.8339,3.3355,7320
+Time=Afternoon AND Day=Weekend => Congestion=High,0.0571,0.8263,3.3033,2750
+Time=Afternoon AND Day=Weekday => Congestion=Severe,0.129,0.7444,2.98,6218
+Time=Evening AND Weather=LowVisibility => Congestion=Medium,0.0204,0.68,2.7196,984
+Time=Evening AND Day=Weekend => Congestion=Medium,0.0469,0.6744,2.6972,2260
+Time=Evening AND Weather=Precipitation => Congestion=Medium,0.0401,0.6699,2.6791,1930
+Time=Evening AND Weather=Clear => Congestion=Medium,0.05,0.6669,2.6673,2409
+Time=Evening => Congestion=Medium,0.1624,0.6558,2.6227,7827
+Time=Evening AND Day=Weekday => Congestion=Medium,0.1155,0.6485,2.5936,5567
+Time=Evening AND Weather=Clouds => Congestion=Medium,0.0519,0.6267,2.5063,2503
+Time=Morning AND Day=Weekday => Congestion=Severe,0.1084,0.5956,2.3845,5225
+Time=Afternoon AND Weather=Clouds => Congestion=Severe,0.0593,0.593,2.374,2859
+Time=Afternoon AND Weather=Clear => Congestion=Severe,0.0333,0.5817,2.3288,1605
+Time=Afternoon => Congestion=Severe,0.1369,0.5646,2.2602,6595
+Time=Afternoon AND Weather=Precipitation => Congestion=Severe,0.0299,0.5327,2.1325,1442
+Time=Morning AND Day=Weekend => Congestion=Medium,0.0369,0.5054,2.0212,1778
+Time=Morning AND Weather=LowVisibility => Congestion=Severe,0.0261,0.4613,1.8467,1258
+Day=Weekend AND Weather=Clouds => Congestion=High,0.0394,0.4471,1.7873,1897
+Time=Afternoon AND Weather=Precipitation => Congestion=High,0.0241,0.4296,1.7175,1163
+Time=Morning => Congestion=Severe,0.1093,0.4285,1.7153,5266
+Time=Morning AND Weather=Clear => Congestion=Severe,0.0273,0.4281,1.7138,1316
+Time=Morning AND Weather=Precipitation => Congestion=Severe,0.0252,0.415,1.6612,1215
+Time=Morning AND Weather=Clouds => Congestion=Severe,0.0307,0.4148,1.6604,1477
+Time=Afternoon => Congestion=High,0.0979,0.404,1.615,4719
+Time=Afternoon AND Weather=Clear => Congestion=High,0.0227,0.3969,1.5866,1095
+Day=Weekday AND Weather=Clouds => Congestion=Severe,0.0877,0.3873,1.5503,4227
+Time=Afternoon AND Weather=Clouds => Congestion=High,0.0385,0.3846,1.5373,1854
+Time=Morning AND Weather=Clouds => Congestion=High,0.0284,0.3839,1.5346,1367
+Time=Morning AND Weather=Precipitation => Congestion=High,0.0231,0.3808,1.5223,1115
+Time=Morning AND Day=Weekday => Congestion=High,0.0672,0.3689,1.4747,3236
+Time=Morning => Congestion=High,0.091,0.3566,1.4257,4383
+Day=Weekend AND Weather=Clear => Congestion=Medium,0.0298,0.3491,1.3962,1437
+Day=Weekend => Congestion=High,0.0987,0.347,1.3872,4754
+Time=Morning AND Weather=Clear => Congestion=High,0.0221,0.3458,1.3824,1063
+Day=Weekend AND Weather=Precipitation => Congestion=Medium,0.0214,0.3426,1.3702,1033
+Day=Weekend => Congestion=Medium,0.0958,0.3371,1.3481,4618
+Day=Weekday => Congestion=Severe,0.241,0.3367,1.348,11613
+Day=Weekend AND Weather=Precipitation => Congestion=High,0.021,0.336,1.3431,1013
+Time=Morning AND Day=Weekend => Congestion=High,0.0238,0.326,1.3034,1147
+Day=Weekday AND Weather=LowVisibility => Congestion=Severe,0.0395,0.3214,1.2868,1902
+Day=Weekend AND Weather=Clear => Congestion=High,0.0273,0.3192,1.2762,1314
+Weather=LowVisibility => Congestion=Low,0.0538,0.3144,1.2576,2591
+Day=Weekday AND Weather=Precipitation => Congestion=Severe,0.0541,0.3112,1.2456,2609
+Day=Weekday AND Weather=Clear => Congestion=Severe,0.0597,0.3102,1.2418,2875
+Day=Weekend AND Weather=Clear => Congestion=Low,0.0261,0.3056,1.2225,1258
+Day=Weekend AND Weather=Clouds => Congestion=Medium,0.0268,0.3047,1.2187,1293
+Time=Evening AND Weather=Clouds => Congestion=High,0.0246,0.2964,1.1851,1184
+Weather=Clouds => Congestion=Severe,0.0916,0.2912,1.1657,4414
+Weather=Clouds => Congestion=High,0.0914,0.2907,1.162,4406
+Day=Weekday AND Weather=LowVisibility => Congestion=Low,0.0354,0.2885,1.1539,1707
+Day=Weekend => Congestion=Low,0.081,0.285,1.1398,3904
+Weather=Clear => Congestion=Low,0.0789,0.2839,1.1357,3800
+Day=Weekday AND Weather=Clear => Congestion=Low,0.0528,0.2743,1.0971,2542
+Weather=Clear => Congestion=Medium,0.0746,0.2686,1.0742,3595
+Weather=Precipitation => Congestion=High,0.061,0.2579,1.031,2940
+Weather=Precipitation => Congestion=Low,0.0601,0.2539,1.0158,2895
+Weather=Precipitation => Congestion=Medium,0.0598,0.2527,1.0107,2881
+Time=Evening => Congestion=High,0.0612,0.2473,0.9884,2951
+Time=Evening AND Day=Weekday => Congestion=High,0.0435,0.2439,0.9752,2094
+Weather=LowVisibility => Congestion=Medium,0.0414,0.2418,0.9672,1993
+Day=Weekday AND Weather=Precipitation => Congestion=Low,0.0415,0.2386,0.9545,2001
+Weather=LowVisibility => Congestion=Severe,0.0406,0.2375,0.9507,1957
+Day=Weekday => Congestion=Low,0.169,0.2361,0.9445,8143
+Weather=Clouds => Congestion=Medium,0.0743,0.2361,0.9443,3579
+Weather=Precipitation => Congestion=Severe,0.0557,0.2354,0.9425,2684
+Time=Afternoon AND Day=Weekday => Congestion=High,0.0409,0.2357,0.9423,1969
+Day=Weekday AND Weather=Clear => Congestion=Medium,0.0448,0.2328,0.9312,2158
+Day=Weekday AND Weather=Clouds => Congestion=High,0.0521,0.2299,0.9189,2509
+Day=Weekday AND Weather=Precipitation => Congestion=High,0.04,0.2298,0.9187,1927
+Weather=Clear => Congestion=High,0.0624,0.2247,0.8981,3007
+Weather=Clear => Congestion=Severe,0.0619,0.2228,0.8919,2982
+Day=Weekday AND Weather=Precipitation => Congestion=Medium,0.0384,0.2204,0.8814,1848
+Day=Weekday => Congestion=Medium,0.1542,0.2155,0.8617,7431
+Day=Weekday => Congestion=High,0.1515,0.2117,0.8462,7300
+Day=Weekday AND Weather=Clouds => Congestion=Medium,0.0474,0.2094,0.8376,2286
+Weather=LowVisibility => Congestion=High,0.0353,0.2063,0.8246,1700
+Day=Weekday AND Weather=LowVisibility => Congestion=High,0.0243,0.1977,0.7905,1170
+Day=Weekday AND Weather=LowVisibility => Congestion=Medium,0.0236,0.1923,0.7692,1138
+Day=Weekday AND Weather=Clear => Congestion=High,0.0351,0.1827,0.7302,1693
+Weather=Clouds => Congestion=Low,0.0573,0.182,0.728,2759
+Day=Weekday AND Weather=Clouds => Congestion=Low,0.0393,0.1734,0.6937,1893
+Time=Night AND Day=Weekday => Congestion=Medium,0.0302,0.166,0.6638,1457
+Time=Morning => Congestion=Medium,0.0419,0.1643,0.657,2019
+Time=Night => Congestion=Medium,0.0385,0.1511,0.6044,1856
+Time=Evening => Congestion=Low,0.0204,0.0822,0.3288,981

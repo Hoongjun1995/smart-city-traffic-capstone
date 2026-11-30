@@ -1,0 +1,6 @@
+2026-11-30 23:24:44,128 | INFO | __main__ | Loaded 48187 rows, 34 columns from C:\Users\PC\Documents\smart-city-traffic-capstone\Part2_python\feature_engineered_traffic.csv
+2026-11-30 23:24:46,383 | INFO | __main__ | Completed K-means clustering with 4 clusters
+2026-11-30 23:24:46,414 | INFO | __main__ | Saved cluster summary and K-means model
+2026-11-30 23:24:46,665 | INFO | __main__ | Saved 91 association rules (minimum support 2%)
+2026-11-30 23:24:46,666 | INFO | __main__ | Saved interpretations to C:\Users\PC\Documents\smart-city-traffic-capstone\Part3_machine_learning\unsupervised_findings.txt
+2026-11-30 23:24:46,666 | INFO | __main__ | Unsupervised learning completed successfully

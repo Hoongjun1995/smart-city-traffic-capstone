@@ -1,0 +1,18 @@
+Part 3 Task 2 - Unsupervised Learning Findings
+
+K-means (4 clusters): traffic volume, time, temperature and weather severity
+were used for grouping. Cluster numbers are arbitrary, not rankings.
+Cluster 0: 16,315 records; average traffic 1,098; average hour 7.7; most common weather Clear; 0.4% High/Severe congestion.
+Cluster 1: 13,486 records; average traffic 4,451; average hour 17.2; most common weather Clouds; 73.5% High/Severe congestion.
+Cluster 2: 13,457 records; average traffic 4,798; average hour 9.7; most common weather Clouds; 90.1% High/Severe congestion.
+Cluster 3: 4,929 records; average traffic 2,955; average hour 12.2; most common weather Snow; 40.4% High/Severe congestion.
+
+Association rules with the highest lift:
+Time=Night AND Day=Weekend => Congestion=Low: lift=3.54, confidence=0.89, support=0.06
+Time=Night AND Weather=Precipitation => Congestion=Low: lift=3.41, confidence=0.85, support=0.05
+Time=Night AND Weather=Clouds => Congestion=Low: lift=3.41, confidence=0.85, support=0.05
+Time=Night AND Weather=Clear => Congestion=Low: lift=3.40, confidence=0.85, support=0.07
+Time=Night => Congestion=Low: lift=3.40, confidence=0.85, support=0.22
+
+Lift above 1 indicates the congestion level is more common with those
+conditions than in the dataset overall. These are associations, not causes.

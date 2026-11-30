@@ -1,0 +1,5 @@
+cluster,records,avg_traffic,avg_hour,avg_temperature_K,high_or_severe_pct,main_weather
+0,16315,1098.22,7.74,279.43,0.39,Clear
+1,13486,4450.91,17.24,287.25,73.49,Clouds
+2,13457,4797.89,9.66,280.37,90.11,Clouds
+3,4929,2954.66,12.25,273.38,40.39,Snow
