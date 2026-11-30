@@ -1,0 +1,2 @@
+algorithm,MAE,R2,iterations,train_rows,test_rows
+neural_network_32_16,306.84,0.9301,43,38549,9638

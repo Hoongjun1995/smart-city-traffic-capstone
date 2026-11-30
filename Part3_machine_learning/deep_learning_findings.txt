@@ -1,0 +1,19 @@
+Deep learning and explainability findings
+=========================================
+Neural network: 2 hidden layers of 32 and 16 neurons.
+Prediction target: hourly traffic_volume.
+Evaluation: last 20% of records by timestamp (chronological split).
+Neural network MAE: 306.84 vehicles; R-squared: 0.9301.
+Training iterations: 43.
+
+Explainability:
+SHAP was applied to the already-trained Random Forest regression model
+from Task 1, using the same inputs and traffic-volume prediction target.
+The SHAP values explain the Random Forest, NOT the neural network itself.
+We use this comparable tree model because TreeExplainer is simpler
+and faster for this assignment. High importance indicates influence
+on model predictions, not causation.
+Top three Random Forest SHAP features: hour_cos, hour, hour_sin.
+
+Limitations: one road corridor; weather and timing features do not
+capture all traffic factors; models can lose accuracy over time.

@@ -1,0 +1,9 @@
+2026-11-30 23:28:58,825 | INFO | __main__ | Loaded 48187 rows with 26 input features
+2026-11-30 23:28:58,825 | INFO | __main__ | Chronological split: 38549 train / 9638 test
+2026-11-30 23:28:58,825 | INFO | __main__ | Training 2-hidden-layer neural network (32, 16 neurons)
+2026-11-30 23:29:02,080 | INFO | __main__ | Neural network: MAE=306.84, R2=0.9301, iterations=43
+2026-11-30 23:29:02,080 | INFO | __main__ | Saved trained neural network
+2026-11-30 23:29:03,207 | INFO | __main__ | Explaining existing Random Forest traffic model using SHAP (120 test rows)
+2026-11-30 23:29:06,058 | INFO | __main__ | Saved SHAP feature importance to C:\Users\PC\Documents\smart-city-traffic-capstone\Part3_machine_learning\shap_importance.csv
+2026-11-30 23:29:06,233 | INFO | __main__ | Saved SHAP figure to C:\Users\PC\Documents\smart-city-traffic-capstone\Part3_machine_learning\shap_importance.png
+2026-11-30 23:29:06,233 | INFO | __main__ | Deep learning and explainability completed successfully
